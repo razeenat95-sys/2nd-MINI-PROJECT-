@@ -1,0 +1,6 @@
+import pandas as pd
+data = pd.read_csv("data.csv")
+data = data.dropna()
+data = data.drop_duplicates()
+data.to_csv("cleaned_data.csv", index=False)
+print("Data cleaning completed. File saved as cleaned_data.csv") 

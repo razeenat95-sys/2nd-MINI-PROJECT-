@@ -1,0 +1,10 @@
+NAME       AGE
+Ramya      18
+Renu       19
+Ram
+Vinoth     21
+Kannan
+Nivedha    16
+Fathima    19 
+Lavanya
+Ganga      20
